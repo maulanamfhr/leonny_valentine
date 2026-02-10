@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Leonny</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+  background: pink;
+  text-align:center;
+  font-family: Arial;
+  padding-top:50px;
+}
+button{
+  padding:15px 30px;
+  font-size:20px;
+  border:none;
+  border-radius:10px;
+  margin:10px;
+}
+#yes{background:red;color:white;}
+#no{background:white;}
+</style>
+</head>
+
+<body>
+<h1>Leonny, will you be my Valentine? 💖</h1>
+
+<button id="yes">YES</button>
+<button id="no">NO</button>
+
+<p id="msg"></p>
+
+<script>
+let noTexts = ["Are you sure?", "Baby pleaseeee", "Say yes 😭", "Come on Leonny"];
+let count = 0;
+
+document.getElementById("no").onclick = function(){
+  count++;
+  document.getElementById("yes").style.fontSize = (20 + count*10)+"px";
+  document.getElementById("msg").innerText = noTexts[count % noTexts.length];
+}
+
+document.getElementById("yes").onclick = function(){
+  document.body.innerHTML = "<h1>I LOVE YOU SO MUCH LEONNY ❤️</h1><p>You are my Valentine forever.</p>";
+}
+</script>
+</body>
+</html>
